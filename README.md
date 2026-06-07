@@ -604,16 +604,14 @@ Please follow the existing code style, comment non-obvious logic, and test local
 
 <div align="center">
 
-### Vishwajitsingh Rajput
+### Arfath Gorte
 
 *Full-Stack Developer · Computer Engineer*
 
-Indira College of Engineering and Management, Pune
-
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Vishwajitsingh-rajput-27)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/vishwajit._.27)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/arfath-7861)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/arfath_7861)
 
 </div>
 
